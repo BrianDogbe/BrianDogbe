@@ -20,7 +20,7 @@ A complete ordering and operations system for a restaurant in Ghana. One Next.js
 
 `Next.js` `TypeScript` `PostgreSQL` `Fastify` `Socket.IO` `Zod` `Tailwind CSS` · Paystack integration · integration tests against PostgreSQL
 
-### [Classy Luxe](https://github.com/BrianDogbe/classy-luxe) · client project, in progress
+### [Classy Luxe](https://github.com/BrianDogbe/classy-luxe) · client project, deployed for client review
 Online store and admin dashboard for a fragrance retailer in Accra, replacing a static one-page site.
 - Product pages with sizes, live stock and verified-buyer reviews
 - Checkout by WhatsApp or Paystack (Mobile Money and card)
@@ -29,17 +29,22 @@ Online store and admin dashboard for a fragrance retailer in Accra, replacing a 
 
 `Next.js` `TypeScript` `Supabase` `PostgreSQL` `Paystack` `Tailwind CSS` `Vercel`
 
-### SkoolSync · school management for senior high schools
+### [EduCore](https://github.com/BrianDogbe/educore) · multi-school management SaaS, in progress
+One platform for basic schools, high schools and universities. The same app adapts its structure and wording to each type of institution (classes and terms vs programmes and semesters). Light/dark themes, accessible and right-to-left ready. Full interface built; backend next.
+
+`Next.js 16` `React 19` `TypeScript` `Tailwind CSS` `shadcn/ui`
+
+### [SkoolSync](https://github.com/BrianDogbe/skoolsync) · school management for senior high schools
 Students, assessments, attendance, report cards, league tables, fees and timetables for Ghanaian SHSs, with WASSCE grading (A1–F9).
 - Many schools on one platform, each school's data kept separate by the database
 - Join codes, admin approval and role permissions, checked by 42 automated permission tests
 
 `React` `TypeScript` `Vite` `Supabase` `Tailwind CSS`
 
-### EduCore · multi-school management SaaS (in progress)
-One platform for primary schools, high schools and universities, with configurable terminology, light/dark themes and right-to-left language support. Interface built; backend next.
+### [CFO Dashboard](https://github.com/BrianDogbe/cfo-dashboard) · finance dashboard
+Revenue, expenses, cash flow, budget vs actual and financial alerts across 8 views, with a light/dark theme.
 
-`Next.js 16` `React 19` `TypeScript` `Tailwind CSS` `shadcn/ui`
+`React` `TypeScript` `Vite` `Tailwind CSS` `shadcn/ui` `Recharts`
 
 ---
 
