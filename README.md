@@ -23,7 +23,7 @@ A complete ordering and operations system for a restaurant in Ghana. One Next.js
 ### [Classy Luxe](https://github.com/BrianDogbe/classy-luxe) · client project, deployed for client review
 Online store and admin dashboard for a fragrance retailer in Accra, replacing a static one-page site.
 - Product pages with sizes, live stock and verified-buyer reviews
-- Checkout by WhatsApp or Paystack (Mobile Money and card)
+- Checkout by WhatsApp, with orders saved and tracked in the admin
 - Admin dashboard with staff, manager and owner roles; orders, inventory and products
 - Security built into the database: row-level security, server-checked prices and payments
 
