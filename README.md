@@ -27,7 +27,7 @@ Online store and admin dashboard for a fragrance retailer in Accra, replacing a 
 - Admin dashboard with staff, manager and owner roles; orders, inventory and products
 - Security built into the database: row-level security, server-checked prices and payments
 
-`Next.js` `TypeScript` `Supabase` `PostgreSQL` `Paystack` `Tailwind CSS` `Vercel`
+`Next.js` `TypeScript` `Supabase` `PostgreSQL` `Tailwind CSS` `Vercel`
 
 ### [EduCore](https://github.com/BrianDogbe/educore) · multi-school management SaaS, in progress
 One platform for basic schools, high schools and universities. The same app adapts its structure and wording to each type of institution (classes and terms vs programmes and semesters). Light/dark themes, accessible and right-to-left ready. Full interface built; backend next.
