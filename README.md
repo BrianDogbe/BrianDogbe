@@ -5,7 +5,7 @@ I build full-stack web apps for real businesses: online ordering, payments, scho
 
 I design for the conditions my users actually have in Ghana: budget phones, slow mobile data, and payments by Mobile Money and Paystack.
 
-🟢 **Open to internships, junior developer and freelance roles.**
+🟢 **Open to remote internships, junior developer and freelance roles, worldwide.**
 
 ---
 
