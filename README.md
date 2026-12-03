@@ -25,7 +25,8 @@ Online store and admin dashboard for a fragrance retailer in Accra, replacing a 
 - Product pages with sizes, live stock and verified-buyer reviews
 - Checkout by WhatsApp, with orders saved and tracked in the admin
 - Admin dashboard with staff, manager and owner roles; orders, inventory and products
-- Security built into the database: row-level security, server-checked prices and payments
+- Admin with light/dark theme and Mobile Money / cash payment recording
+- Security built into the database: row-level security, server-checked prices and stock
 
 `Next.js` `TypeScript` `Supabase` `PostgreSQL` `Tailwind CSS` `Vercel`
 
