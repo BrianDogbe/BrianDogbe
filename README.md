@@ -62,4 +62,4 @@ Revenue, expenses, cash flow, budget vs actual and financial alerts across 8 vie
 ## 📫 Get in touch
 
 - **Email:** dogbebrian1@gmail.com
-- **LinkedIn:** _coming soon_
+- **LinkedIn:** [linkedin.com/in/briandogbe](https://www.linkedin.com/in/briandogbe/)
