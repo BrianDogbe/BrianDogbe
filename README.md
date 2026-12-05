@@ -51,12 +51,12 @@ Revenue, expenses, cash flow, budget vs actual and financial alerts across 8 vie
 
 ## 🛠️ Tech I work with
 
-**Languages:** TypeScript · JavaScript · SQL · HTML/CSS · C++ · Python · Java
-**Frontend:** React · Next.js · Vite · Tailwind CSS · shadcn/ui · Framer Motion · Recharts
-**Backend & data:** Node.js · Express · Fastify · Socket.IO · PostgreSQL · Supabase · Firebase · SQLite
+**Languages:** TypeScript · JavaScript · SQL · HTML/CSS
+**Frontend:** React · Next.js · Vite · Tailwind CSS · shadcn/ui · Recharts
+**Backend & data:** Node.js · Express · Fastify · Socket.IO · PostgreSQL · Supabase · Firebase
 **Mobile:** React Native · Expo
-**Payments:** Paystack · MTN MoMo API
-**Tools:** Git & GitHub · Vercel · Cloudflare · Docker · Figma · VS Code
+**Payments:** Paystack · Mobile Money
+**Tools:** Git & GitHub · Vercel · Docker · Figma · VS Code
 
 ---
 
@@ -64,3 +64,4 @@ Revenue, expenses, cash flow, budget vs actual and financial alerts across 8 vie
 
 - **Email:** dogbebrian1@gmail.com
 - **LinkedIn:** [linkedin.com/in/briandogbe](https://www.linkedin.com/in/briandogbe/)
+- **Portfolio:** [briandogbe.vercel.app](https://briandogbe.vercel.app)
