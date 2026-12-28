@@ -57,7 +57,6 @@ Revenue, expenses, cash flow, budget vs actual and financial alerts across 8 vie
 - **Payments:** Mobile Money (MoMo) payment tracking
 - **Mobile:** React Native · Expo
 - **Tools:** Git & GitHub · Vercel · Docker · Figma · VS Code
-
 ---
 
 ## 📫 Get in touch
