@@ -3,7 +3,7 @@
 **Software Engineering student at Ghana Communication Technology University (GCTU), Accra.**
 I build full-stack web apps for real businesses: online ordering, e-commerce and school management.
 
-I design for the conditions my users actually have in Ghana: budget phones, slow mobile data, and payments by Mobile Money and Paystack.
+I design for the conditions my users actually have in Ghana: budget phones, slow mobile data, and payments by Mobile Money.
 
 🟢 **Open to remote internships, junior developer and freelance roles, worldwide.**
 
