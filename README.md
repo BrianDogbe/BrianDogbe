@@ -56,7 +56,6 @@ Revenue, expenses, cash flow, budget vs actual and financial alerts across 8 vie
 - **Backend & data:** Node.js · Express · PostgreSQL · Supabase · Firebase
 - **Payments:** Mobile Money (MoMo) payment tracking
 - **Mobile:** React Native · Expo
-- **Payments:** Paystack · Mobile Money
 - **Tools:** Git & GitHub · Vercel · Docker · Figma · VS Code
 
 ---
