@@ -1,7 +1,7 @@
 # Hi, I'm Brian Dela Dogbe 👋
 
 **Software Engineering student at Ghana Communication Technology University (GCTU), Accra.**
-I build full-stack web apps for real businesses: online ordering, payments, school management and e-commerce.
+I build full-stack web apps for real businesses: online ordering, e-commerce and school management.
 
 I design for the conditions my users actually have in Ghana: budget phones, slow mobile data, and payments by Mobile Money and Paystack.
 
@@ -11,14 +11,14 @@ I design for the conditions my users actually have in Ghana: budget phones, slow
 
 ## 🚀 Featured projects
 
-### [Bite & Sips Platform](https://github.com/BrianDogbe/bite-and-sips-platform) · client project, in progress
-A complete ordering and operations system for a restaurant in Ghana. One Next.js app and one PostgreSQL database run four parts:
-- **Customer website:** menu, cart, scheduled pickup, delivery by GPS or area, live order tracking
-- **Kitchen display:** live order queue with timers and new-order alerts
-- **Rider app (PWA):** accept deliveries, navigate, confirm with a 4-digit PIN
-- **Admin portal:** orders, refunds, menu, inventory, finance reports, staff roles, audit log
+### [Bite & Sips](https://github.com/BrianDogbe/bite-and-sips) · client project, in progress
+Ordering website and admin dashboard for a restaurant in Tema. Customers build their order on the menu and send it on WhatsApp; staff run everything from the admin.
+- Orders saved first (e.g. `BS-1001`) with prices set by the database, then sent on WhatsApp
+- Opening hours, closed days and a pause switch enforced by the database
+- Admin: orders, MoMo/cash payments, stock and "Sold out today", menu, hours, reviews, quick search and new-order alerts
+- Ready-made WhatsApp messages for each order step, and limits against fake-order floods
 
-`Next.js` `TypeScript` `PostgreSQL` `Fastify` `Socket.IO` `Zod` `Tailwind CSS` · Paystack integration · integration tests against PostgreSQL
+`Next.js` `TypeScript` `Supabase` `PostgreSQL` `Tailwind CSS` `Zod`
 
 ### [Classy Luxe](https://github.com/BrianDogbe/classy-luxe) · client project, deployed for client review
 Online store and admin dashboard for a fragrance retailer in Accra, replacing a static one-page site.
