@@ -35,7 +35,7 @@ One platform for basic schools, high schools and universities. The same app adap
 
 `Next.js 16` `React 19` `TypeScript` `Tailwind CSS` `shadcn/ui`
 
-### [SkoolSync](https://github.com/BrianDogbe/skoolsync) · school management for senior high schools
+### [SkoolSync](https://github.com/BrianDogbe/skoolsync) · client project, in progress
 Students, assessments, attendance, report cards, league tables, fees and timetables for Ghanaian SHSs, with WASSCE grading (A1–F9).
 - Many schools on one platform, each school's data kept separate by the database
 - Join codes, admin approval and role permissions, checked by 42 automated permission tests
