@@ -11,7 +11,9 @@ I design for the conditions my users actually have in Ghana: budget phones, slow
 
 ## 🚀 Featured projects
 
-### [Bite & Sips](https://github.com/BrianDogbe/bite-and-sips) · client project, in progress
+_Client projects link to their case studies on my portfolio. Their code is private, but I'm happy to walk you through it._
+
+### [Bite & Sips](https://briandogbe.vercel.app/projects/bite-and-sips) · client project, in progress
 Ordering website and admin dashboard for a restaurant in Tema. Customers build their order on the menu and send it on WhatsApp; staff run everything from the admin.
 - Orders saved first (e.g. `BS-1001`) with prices set by the database, then sent on WhatsApp
 - Opening hours, closed days and a pause switch enforced by the database
@@ -20,7 +22,7 @@ Ordering website and admin dashboard for a restaurant in Tema. Customers build t
 
 `Next.js` `TypeScript` `Supabase` `PostgreSQL` `Tailwind CSS` `Zod`
 
-### [Classy Luxe](https://github.com/BrianDogbe/classy-luxe) · client project, deployed for client review
+### [Classy Luxe](https://briandogbe.vercel.app/projects/classy-luxe) · client project, deployed for client review
 Online store and admin dashboard for a fragrance retailer in Accra, replacing a static one-page site.
 - Product pages with sizes, live stock and verified-buyer reviews
 - Checkout by WhatsApp, with orders saved and tracked in the admin
@@ -35,7 +37,7 @@ One platform for basic schools, high schools and universities. The same app adap
 
 `Next.js 16` `React 19` `TypeScript` `Tailwind CSS` `shadcn/ui`
 
-### [SkoolSync](https://github.com/BrianDogbe/skoolsync) · client project, in progress
+### [SkoolSync](https://briandogbe.vercel.app/projects/skoolsync) · client project, in progress
 Students, assessments, attendance, report cards, league tables, fees and timetables for Ghanaian SHSs, with WASSCE grading (A1–F9).
 - Many schools on one platform, each school's data kept separate by the database
 - Join codes, admin approval and role permissions, checked by 42 automated permission tests
