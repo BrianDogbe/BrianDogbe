@@ -44,7 +44,7 @@ Students, assessments, attendance, report cards, league tables, fees and timetab
 - Many schools on one platform, each school's data kept separate by the database
 - Join codes, admin approval and role permissions, checked by 42 automated permission tests
 
-`React` `TypeScript` `Vite` `Supabase` `Tailwind CSS`
+`React` `TypeScript` `Vite` `Supabase` `PostgreSQL` `Tailwind CSS`
 
 ### [CFO Dashboard](https://github.com/BrianDogbe/cfo-dashboard) · finance dashboard
 Revenue, expenses, cash flow, budget vs actual and financial alerts across 8 views, with a light/dark theme.
