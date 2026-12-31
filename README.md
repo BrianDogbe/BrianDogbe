@@ -13,14 +13,16 @@ I design for the conditions my users actually have in Ghana: budget phones, slow
 
 _Client projects link to their case studies on my portfolio. Their code is private, but I'm happy to walk you through it._
 
-### [Bite & Sips](https://briandogbe.vercel.app/projects/bite-and-sips) · client project, in progress
-Ordering website and admin dashboard for a restaurant in Tema. Customers build their order on the menu and send it on WhatsApp; staff run everything from the admin.
+### [Nenase Bites & Sips](https://briandogbe.vercel.app/projects/bite-and-sips) · client project, in progress
+Ordering website and admin dashboard for a restaurant in Tema. Customers build their order on the menu, send it on WhatsApp and pay by Mobile Money; staff run everything from the admin.
 - Orders saved first (e.g. `BS-1001`) with prices set by the database, then sent on WhatsApp
-- Opening hours, closed days and a pause switch enforced by the database
-- Admin: orders, MoMo/cash payments, stock and "Sold out today", menu, hours, reviews, quick search and new-order alerts
-- Ready-made WhatsApp messages for each order step, and limits against fake-order floods
+- Pay first by MoMo: the kitchen starts once the payment arrives, and staff record it in the admin
+- Menu search that forgives spelling mistakes, and dishes with several options in any mix
+- Installs on a phone's home screen like an app, with an offline page
+- New-order alerts for staff with a chime and phone notifications, even when the admin is closed
+- Opening hours, closed days and a pause switch enforced by the database, and limits against fake-order floods
 
-`Next.js` `TypeScript` `Supabase` `PostgreSQL` `Tailwind CSS` `Zod`
+`Next.js` `TypeScript` `Supabase` `PostgreSQL` `Tailwind CSS` `Zod` `Web Push`
 
 ### [Classy Luxe](https://briandogbe.vercel.app/projects/classy-luxe) · client project, deployed for client review
 Online store and admin dashboard for a fragrance retailer in Accra, replacing a static one-page site.
